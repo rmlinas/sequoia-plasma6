@@ -1,0 +1,25 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "shrekbytes@duck.com",
+                "Name": "ShrekBytes"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "Active window title and icon, based on Window Title Reborn",
+        "Icon": "preferences-desktop",
+        "Id": "io.github.rmlinas.sequoia.window-title",
+        "License": "GPL-3.0-or-later",
+        "Name": "Sequoia Window Title",
+        "Version": "1.0.0-plasma6.6+sequoia.1",
+        "Website": "https://github.com/ShrekBytes/window-title-reborn"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-API-Minimum-Version": "6.6",
+    "X-KDE-ParentApp": "",
+    "Keyword": "window title icon",
+    "X-Sequoia-Upstream": "Window Title Reborn v1.0.0-plasma6.6",
+    "X-Sequoia-Upstream-Commit": "7eecb8464db331e34090b9e2a567d3f4435e4038"
+}

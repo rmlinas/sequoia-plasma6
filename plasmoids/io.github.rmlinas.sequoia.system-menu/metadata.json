@@ -1,0 +1,22 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "rmlinas"
+      }
+    ],
+    "Category": "Application Launchers",
+    "Description": "Full system menu and runtime information dialog",
+    "Icon": "start-here-kde-plasma-symbolic",
+    "Id": "io.github.rmlinas.sequoia.system-menu",
+    "License": "GPL-3.0-or-later",
+    "Name": "Sequoia-inspired System Menu",
+    "ServiceTypes": [
+      "Plasma/Applet"
+    ],
+    "Version": "1.1.0",
+    "Website": "https://github.com/rmlinas"
+  },
+  "X-Plasma-API-Minimum-Version": "6.6"
+}

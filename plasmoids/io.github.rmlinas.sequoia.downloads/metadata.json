@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "rmlinas"
+      }
+    ],
+    "Category": "Utilities",
+    "Description": "XDG Downloads stack with safe URL opening",
+    "Icon": "folder-download",
+    "Id": "io.github.rmlinas.sequoia.downloads",
+    "Name": "Sequoia-inspired Downloads",
+    "Version": "1.1.0",
+    "License": "GPL-3.0-or-later",
+    "Website": "https://github.com/rmlinas"
+  },
+  "X-Plasma-API-Minimum-Version": "6.6"
+}

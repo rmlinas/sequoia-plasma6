@@ -1,0 +1,22 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "rmlinas"
+      }
+    ],
+    "Category": "Date and Time",
+    "Description": "Sequoia-style time and date with a calendar popup",
+    "Icon": "clock",
+    "Id": "io.github.rmlinas.sequoia.clock",
+    "License": "GPL-3.0-or-later",
+    "Name": "Sequoia Clock",
+    "ServiceTypes": [
+      "Plasma/Applet"
+    ],
+    "Version": "1.0.0",
+    "Website": "https://github.com/rmlinas"
+  },
+  "X-Plasma-API-Minimum-Version": "6.6"
+}

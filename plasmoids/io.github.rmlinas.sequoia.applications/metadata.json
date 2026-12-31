@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "rmlinas"
+      }
+    ],
+    "Category": "Application Launchers",
+    "Description": "Dynamic searchable applications stack with list, grid and utilities views",
+    "Icon": "folder-applications",
+    "Id": "io.github.rmlinas.sequoia.applications",
+    "Name": "Sequoia-inspired Applications",
+    "Version": "1.1.0",
+    "Website": "https://github.com/rmlinas",
+    "License": "GPL-3.0-or-later"
+  },
+  "X-Plasma-API-Minimum-Version": "6.6"
+}
